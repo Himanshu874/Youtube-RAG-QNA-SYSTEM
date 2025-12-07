@@ -1,0 +1,27 @@
+# FastAPI backend
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# YouTube transcript fetching
+youtube-transcript-api
+langdetect
+
+# LangChain ecosystem (free)
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+
+# HuggingFace models (free)
+transformers
+huggingface-hub
+
+# Embeddings + Vector DB (free)
+sentence-transformers
+faiss-cpu
+
+# Token handling
+tiktoken
+googletrans 
+deep-translator
